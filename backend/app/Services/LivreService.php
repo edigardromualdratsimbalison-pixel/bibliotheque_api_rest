@@ -22,4 +22,16 @@ class LivreService
     {
         return Livre::create($dto->toArray());
     }
+
+        public function update(Livre $livre, array $data): Livre
+    {
+        $livre->update($data);
+
+        return $livre;
+    }
+
+    public function delete(Livre $livre): void
+    {
+        $livre->delete();
+    }
 }
